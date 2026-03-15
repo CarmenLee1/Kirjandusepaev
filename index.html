@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eesti kirjanduse päeva kahoot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Eesti kirjanduse päeva kahoot</h1>
+        <p class="sub">
+          Vasta kirjanduse päeva Kahooti küsimustele ja vaata,
+          kas sinu vastus oli õige või vale ning kui paljud gümnasistid vastasid samamoodi.
+        </p>
+      </div>
+
+      <div class="qr-box">
+        <img id="qrImage" alt="QR-kood sellele lehele">
+        <p class="qr-text">QR-kood sellele lehele</p>
+      </div>
+    </section>
+
+    <section class="summary">
+      <div class="summary-card">
+        <strong>Küsimusi kokku:</strong>
+        <span id="questionCount">0</span>
+      </div>
+
+      <div class="summary-card">
+        <strong>Infoplokke:</strong>
+        <span id="infoCount">0</span>
+      </div>
+    </section>
+
+    <form id="quizForm"></form>
+
+    <section class="actions">
+      <button type="button" id="checkBtn" class="btn primary">
+        Kontrolli vastuseid
+      </button>
+
+      <button type="button" id="resetBtn" class="btn secondary">
+        Tühjenda
+      </button>
+    </section>
+
+    <section id="results" class="results hidden"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+

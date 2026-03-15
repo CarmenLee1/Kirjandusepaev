@@ -1,0 +1,239 @@
+root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --accent:#2563eb;
+  --ok:#15803d;
+  --warn:#b45309;
+  --bad:#b91c1c;
+  --border:#e5e7eb;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.45;
+}
+
+.wrap{
+  max-width:900px;
+  margin:0 auto;
+  padding:24px 16px 80px;
+}
+
+/* PEALKIRI */
+
+.hero{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:22px;
+  margin-bottom:18px;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+h1{
+  margin:0 0 10px;
+}
+
+.sub{
+  margin:0;
+  color:var(--muted);
+}
+
+/* QR */
+
+.qr-box{
+  text-align:center;
+}
+
+.qr-box img{
+  width:140px;
+  height:140px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  background:white;
+}
+
+.qr-text{
+  margin-top:6px;
+  font-size:0.9rem;
+  color:var(--muted);
+}
+
+/* SUMMARY */
+
+.summary{
+  display:flex;
+  gap:12px;
+  margin-bottom:18px;
+}
+
+.summary-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:12px 16px;
+}
+
+/* KÜSIMUSED */
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:18px;
+  margin-bottom:14px;
+}
+
+.info-card{
+  border-left:5px solid var(--accent);
+  background:#f8fbff;
+}
+
+.qhead{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-bottom:10px;
+}
+
+.qid{
+  font-weight:700;
+  color:var(--accent);
+}
+
+.qtext{
+  margin:0;
+  font-size:1.05rem;
+  font-weight:700;
+}
+
+.meta{
+  color:var(--muted);
+  font-size:0.9rem;
+}
+
+/* VALIKUD */
+
+.options{
+  display:grid;
+  gap:10px;
+  margin-top:10px;
+}
+
+.option{
+  display:block;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:12px 14px;
+  cursor:pointer;
+  background:white;
+}
+
+.option:hover{
+  background:#f7f9ff;
+  border-color:#c7d2fe;
+}
+
+.option input{
+  margin-right:10px;
+}
+
+/* NUPUD */
+
+.actions{
+  display:flex;
+  gap:10px;
+  margin-top:20px;
+}
+
+.btn{
+  border:0;
+  border-radius:10px;
+  padding:12px 16px;
+  font-size:1rem;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.primary{
+  background:var(--accent);
+  color:white;
+}
+
+.secondary{
+  background:#e8eefc;
+  color:#1d4ed8;
+}
+
+/* TULEMUSED */
+
+.results{
+  margin-top:20px;
+}
+
+.hidden{
+  display:none;
+}
+
+.scorebox,
+.result-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:18px;
+  margin-bottom:14px;
+}
+
+.bigscore{
+  font-size:1.5rem;
+  font-weight:800;
+}
+
+.badges{
+  margin:10px 0;
+}
+
+.badge{
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:999px;
+  font-size:0.8rem;
+  font-weight:700;
+  margin-right:8px;
+}
+
+.badge.ok{
+  background:#e9f9ee;
+  color:var(--ok);
+}
+
+.badge.no{
+  background:#fdecec;
+  color:var(--bad);
+}
+
+.badge.warn{
+  background:#fff4e5;
+  color:var(--warn);
+}
+
+.line{
+  margin:6px 0;
+}
+
+.foot{
+  color:var(--muted);
+  font-size:0.9rem;
+}
